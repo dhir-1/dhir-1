@@ -25,11 +25,11 @@
 
 > *"The goal is not to be perfect. The goal is to keep going."*
 
-I'm a freshly graduated BCA student from **Gujarat, India** — and honestly? I'm just getting started. 🚀
+I'm a freshly graduated BCA student from **Gujarat, India** and honestly? I'm just getting started. 🚀
 
-My world revolves around **data** — analyzing it, predicting with it, and building things that actually make sense of it. Ever since AI started reshaping everything around us, I knew this was the space I wanted to grow in. So here I am — diving deep into **Machine Learning, Deep Learning, and Data Science**, one model at a time.
+My world revolves around **data** and analyzing it, predicting and building things that actually make sense of it. Ever since AI started reshaping everything around us, I knew this was the space I wanted to grow in. So here I am diving deep into **Machine Learning, Deep Learning, and Data Science**, one model at a time.
 
-I don't claim to know it all. Far from it. But I show up every day, curious and ready to learn — and that's what keeps me going. Whether it's debugging a stubborn model, exploring a new dataset, or building a full-stack app from scratch, I genuinely enjoy the process of **creating things that work**.
+I don't claim that I know everything for now. But I try to learn something new every day and that's what keeps me going. Whether it's debugging a model, exploring a new dataset, or building a full-stack app from scratch, I genuinely enjoy the process of **creating things that work**.
 
 On the side? I've been editing videos for 4 years — because apparently one creative outlet wasn't enough 😄
 
